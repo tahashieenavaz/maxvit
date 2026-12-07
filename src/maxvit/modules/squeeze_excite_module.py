@@ -16,5 +16,5 @@ class SqueezeExciteModule(torch.nn.Module):
 
     def forward(self, x: torch.Tensor) -> torch.Tensor:
         mean = x.mean(dim=(2, 3), keepdim=True)
-        scale = self.get_scale(mean)
+        scale = self.get_scale(mean=mean)
         return x * scale

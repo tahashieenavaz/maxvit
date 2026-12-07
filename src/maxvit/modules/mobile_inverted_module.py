@@ -11,10 +11,10 @@ class MobileInvertedModule(torch.nn.Module):
         stride: int = 1,
         expansion: float = 4.0,
         squeeze_ratio: float = 0.25,
-        path_drop: float = 0.0,
+        drop: float = 0.0,
     ):
         super().__init__()
-        self.path_drop = path_drop
+        self.drop = drop
         mid_dim = int(output_dimension * expansion)
         sqz_dim = int(output_dimension * squeeze_ratio)
         self.projection = (
@@ -43,6 +43,4 @@ class MobileInvertedModule(torch.nn.Module):
         )
 
     def forward(self, x: torch.Tensor) -> torch.Tensor:
-        return self.projection(x) + drop_path(
-            self.block(x), self.path_drop, self.training
-        )
+        return self.projection(x) + drop_path(self.block(x), self.drop, self.training)

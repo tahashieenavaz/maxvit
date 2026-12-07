@@ -4,6 +4,7 @@ from .partition_attention_module import PartitionAttentionModule
 
 
 class MaxVitModule(torch.nn.Module):
+
     def __init__(
         self,
         input_dimension: int,
@@ -18,10 +19,10 @@ class MaxVitModule(torch.nn.Module):
             input_dimension, output_dimension, stride, drop=drop
         )
         self.window_attention = PartitionAttentionModule(
-            output_dimension, num_heads, P, "window", drop
+            output_dimension, num_heads, P, "window", drop=drop
         )
         self.grid_attention = PartitionAttentionModule(
-            output_dimension, num_heads, P, "grid", drop
+            output_dimension, num_heads, P, "grid", drop=drop
         )
 
     def forward(self, x: torch.Tensor) -> torch.Tensor:
