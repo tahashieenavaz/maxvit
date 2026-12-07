@@ -1,5 +1,5 @@
 import torch
-from maxvit.functions import drop_path
+from src.maxvit.functions import drop_path
 from .squeeze_excite_module import SqueezeExciteModule
 
 

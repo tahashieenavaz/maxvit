@@ -1,5 +1,5 @@
 import torch
-from maxvit.modules import MaxVitModule
+from src.maxvit.modules import MaxVitModule
 
 
 class MaxVit(torch.nn.Module):
