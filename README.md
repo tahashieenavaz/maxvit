@@ -5,9 +5,9 @@ A minimal PyTorch implementation of MaxViT (Muti-Axis Vision Transformer).
 ## Usage
 
 ```py
-from maxvit import MaxVit
+from maxvit import MaxViT
 
-model = MaxVit(
+model = MaxViT(
     input_channels = 3,
     num_classes = 1000,
     stem_dimension = 64,
