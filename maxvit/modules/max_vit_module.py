@@ -1,6 +1,6 @@
 import torch
-from .MobileInvertedModule import MobileInvertedModule
-from .PartitionAttentionModule import PartitionAttentionModule
+from .mobile_inverted_module import MobileInvertedModule
+from .partition_attention_module import PartitionAttentionModule
 
 
 class MaxVitModule(torch.nn.Module):

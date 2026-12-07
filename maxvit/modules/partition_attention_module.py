@@ -1,6 +1,6 @@
 import torch
 from maxvit.functions import drop_path
-from .RelativePositionalAttentionModule import RelativePositionalAttentionModule
+from .relative_positional_attention_module import RelativePositionalAttentionModule
 
 
 class PartitionAttentionModule(torch.nn.Module):

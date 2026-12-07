@@ -1,6 +1,6 @@
 import torch
 from maxvit.functions import drop_path
-from .SqueezeExciteModule import SqueezeExciteModule
+from .squeeze_excite_module import SqueezeExciteModule
 
 
 class MobileInvertedModule(torch.nn.Module):
