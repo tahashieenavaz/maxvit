@@ -2,6 +2,10 @@
 
 A minimal PyTorch implementation of MaxViT (Muti-Axis Vision Transformer).
 
+<div align="center">
+    <img src="./art/arch.jpeg" />
+</div>
+
 ## Usage
 
 ```py
