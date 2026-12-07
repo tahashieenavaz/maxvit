@@ -31,3 +31,14 @@ Use PyPI:
 ```bash
 pip install maxvit
 ```
+
+## Reference
+
+```bibtex
+@misc{2204.01697,
+    Title = {MaxViT: Multi-Axis Vision Transformer},
+    Author = {Zhengzhong Tu and Hossein Talebi and Han Zhang and Feng Yang and Peyman Milanfar and Alan Bovik and Yinxiao Li},
+    Year = {2022},
+    Eprint = {arXiv:2204.01697},
+}
+```
