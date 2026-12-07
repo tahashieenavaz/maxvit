@@ -1,0 +1,82 @@
+[build-system]
+requires = [
+    "setuptools>=77.0",
+    "setuptools-scm>=8.0",
+]
+build-backend = "setuptools.build_meta"
+
+
+[project]
+name = "maxvit"
+dynamic = ["version"]
+
+description = "A PyTorch implementation of MaxViT."
+readme = { file = "README.md", content-type = "text/markdown" }
+requires-python = ">=3.9"
+
+license = "MIT"
+license-files = ["LICENSE*"]
+
+authors = [
+    { name = "Taha Shieenavaz", email = "tahashieenavaz@gmail.com" },
+]
+
+keywords = []
+
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+
+dependencies = ["torch"]
+
+
+[project.optional-dependencies]
+dev = [
+    "build",
+    "pytest",
+    "pytest-cov",
+    "ruff",
+    "mypy",
+    "twine",
+]
+
+
+[project.urls]
+Homepage = "https://github.com/tahashieenavaz/maxvit"
+Repository = "https://github.com/tahashieenavaz/maxvit"
+Documentation = "https://github.com/tahashieenavaz/maxvit#readme"
+Issues = "https://github.com/tahashieenavaz/maxvit/issues"
+Changelog = "https://github.com/tahashieenavaz/maxvit/blob/main/CHANGELOG.md"
+
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+
+[tool.setuptools.packages.find]
+where = ["src"]
+exclude = [
+    "tests*",
+    "docs*",
+    "scripts*",
+]
+
+
+[tool.setuptools.package-data]
+maxvit = ["*.md", "*.txt", "*.png"]
+
+
+[tool.setuptools_scm]
+version_scheme = "guess-next-dev"
+local_scheme = "no-local-version"
